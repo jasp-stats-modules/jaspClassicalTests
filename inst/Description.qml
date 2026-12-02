@@ -11,6 +11,7 @@ Description
 	maintainer	: "JASP Team <info@jasp-stats.org>"
 	website		: "https://jasp-stats.org"
 	license		: "GPL (>= 2)"
+	hasWrappers	: true
 	icon        : "ribbon-classical-tests.svg" // Located in /inst/icons/
 	preloadData: true
 	requiresData: true
