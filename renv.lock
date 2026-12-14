@@ -1518,11 +1518,11 @@
       "RemoteHost": "api.github.com",
       "RemoteUsername": "jasp-stats",
       "RemoteRepo": "jaspAnova",
-      "RemoteSha": "92ac5690f3b6e60e3d604ae7a7ad0c819d6b00ed"
+      "RemoteSha": "9a6f5db818003994a5019dc8347627831783c404"
     },
     "jaspBase": {
       "Package": "jaspBase",
-      "Version": "0.20.7",
+      "Version": "0.20.9",
       "Source": "GitHub",
       "Requirements": [
         "cli",
@@ -1549,7 +1549,7 @@
       "RemoteHost": "api.github.com",
       "RemoteUsername": "jasp-stats",
       "RemoteRepo": "jaspBase",
-      "RemoteSha": "e493e11c7f4db4a62125271b63ffd837f1c6726d"
+      "RemoteSha": "82219ae3a95022da2ec9eff3482f83edcc24923c"
     },
     "jaspDescriptives": {
       "Package": "jaspDescriptives",
@@ -1566,18 +1566,20 @@
         "ggrain",
         "ggh4x",
         "ggpp",
+        "ggsci",
         "ggtext",
         "dplyr",
         "tidyplots",
         "ggpubr",
         "forcats",
-        "patchwork"
+        "patchwork",
+        "withr"
       ],
       "RemoteType": "github",
       "RemoteHost": "api.github.com",
       "RemoteUsername": "jasp-stats",
       "RemoteRepo": "jaspDescriptives",
-      "RemoteSha": "b9fcdd54780d32b5cf48277d4b4f7bc6efa975a4"
+      "RemoteSha": "2e079e35c4d9073162f818fa147105dd45638a98"
     },
     "jaspFrequencies": {
       "Package": "jaspFrequencies",
@@ -1600,7 +1602,7 @@
       "RemoteHost": "api.github.com",
       "RemoteUsername": "jasp-stats",
       "RemoteRepo": "jaspFrequencies",
-      "RemoteSha": "e73b9405c7e0ee2c39b25172a919039c668d555c"
+      "RemoteSha": "6ac6091fd783c741f3f5a81b5ebdced04b92584c"
     },
     "jaspGraphs": {
       "Package": "jaspGraphs",
@@ -1626,7 +1628,7 @@
       "RemoteHost": "api.github.com",
       "RemoteUsername": "jasp-stats",
       "RemoteRepo": "jaspGraphs",
-      "RemoteSha": "acb012951f6faffe7aed0cabd2b29647db4879fc"
+      "RemoteSha": "dbfed0bee84337a700a10f2fb3277db4722715af"
     },
     "jaspRegression": {
       "Package": "jaspRegression",
@@ -1660,7 +1662,7 @@
       "RemoteHost": "api.github.com",
       "RemoteUsername": "jasp-stats",
       "RemoteRepo": "jaspRegression",
-      "RemoteSha": "bbd71e94777bccaf6039c93babaac0d4cede500c"
+      "RemoteSha": "d668992267288ea7fbf68e4f14b683886b30a1ab"
     },
     "jaspTTests": {
       "Package": "jaspTTests",
@@ -1680,7 +1682,7 @@
       "RemoteHost": "api.github.com",
       "RemoteUsername": "jasp-stats",
       "RemoteRepo": "jaspTTests",
-      "RemoteSha": "889f7e8059fe2810b957d31b894e4bfcaa864312"
+      "RemoteSha": "6da1e9602492e941f3053f2cafd5b65ee26e7b35"
     },
     "jpeg": {
       "Package": "jpeg",
