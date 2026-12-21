@@ -1488,7 +1488,7 @@
     },
     "jaspAnova": {
       "Package": "jaspAnova",
-      "Version": "0.96.9",
+      "Version": "0.96.9.1",
       "Source": "GitHub",
       "Requirements": [
         "afex",
@@ -1518,7 +1518,7 @@
       "RemoteHost": "api.github.com",
       "RemoteUsername": "jasp-stats",
       "RemoteRepo": "jaspAnova",
-      "RemoteSha": "9a6f5db818003994a5019dc8347627831783c404"
+      "RemoteSha": "62bd34fb9af784b6f61e8eac46dc28218b56e0d8"
     },
     "jaspBase": {
       "Package": "jaspBase",
@@ -1549,11 +1549,11 @@
       "RemoteHost": "api.github.com",
       "RemoteUsername": "jasp-stats",
       "RemoteRepo": "jaspBase",
-      "RemoteSha": "82219ae3a95022da2ec9eff3482f83edcc24923c"
+      "RemoteSha": "24b23ebaa8f0ce1be51d9dee33cbecd07e838ffe"
     },
     "jaspDescriptives": {
       "Package": "jaspDescriptives",
-      "Version": "0.98.1",
+      "Version": "0.98.1.1",
       "Source": "GitHub",
       "Requirements": [
         "ggplot2",
@@ -1579,11 +1579,11 @@
       "RemoteHost": "api.github.com",
       "RemoteUsername": "jasp-stats",
       "RemoteRepo": "jaspDescriptives",
-      "RemoteSha": "2e079e35c4d9073162f818fa147105dd45638a98"
+      "RemoteSha": "1025eb9a911e6e588afac134327d58ef584113c1"
     },
     "jaspFrequencies": {
       "Package": "jaspFrequencies",
-      "Version": "0.96.5",
+      "Version": "0.96.5.1",
       "Source": "GitHub",
       "Requirements": [
         "abtest",
@@ -1602,7 +1602,7 @@
       "RemoteHost": "api.github.com",
       "RemoteUsername": "jasp-stats",
       "RemoteRepo": "jaspFrequencies",
-      "RemoteSha": "6ac6091fd783c741f3f5a81b5ebdced04b92584c"
+      "RemoteSha": "d1639df74cdb5b790e6382e864ce8ded8c759f07"
     },
     "jaspGraphs": {
       "Package": "jaspGraphs",
@@ -1628,11 +1628,11 @@
       "RemoteHost": "api.github.com",
       "RemoteUsername": "jasp-stats",
       "RemoteRepo": "jaspGraphs",
-      "RemoteSha": "dbfed0bee84337a700a10f2fb3277db4722715af"
+      "RemoteSha": "aa54caad3b93bc3190bed633ae8b2b3a7fa17b75"
     },
     "jaspRegression": {
       "Package": "jaspRegression",
-      "Version": "0.96.5",
+      "Version": "0.96.5.1",
       "Source": "GitHub",
       "Requirements": [
         "BAS",
@@ -1662,11 +1662,11 @@
       "RemoteHost": "api.github.com",
       "RemoteUsername": "jasp-stats",
       "RemoteRepo": "jaspRegression",
-      "RemoteSha": "d668992267288ea7fbf68e4f14b683886b30a1ab"
+      "RemoteSha": "7292ab314a61083d73b53b80f7448862aa1ceb73"
     },
     "jaspTTests": {
       "Package": "jaspTTests",
-      "Version": "0.96.5",
+      "Version": "0.96.5.1",
       "Source": "GitHub",
       "Requirements": [
         "BayesFactor",
@@ -1682,7 +1682,7 @@
       "RemoteHost": "api.github.com",
       "RemoteUsername": "jasp-stats",
       "RemoteRepo": "jaspTTests",
-      "RemoteSha": "6da1e9602492e941f3053f2cafd5b65ee26e7b35"
+      "RemoteSha": "94e6e3450af40b10b63f9564773e02f7f077c86a"
     },
     "jpeg": {
       "Package": "jpeg",
